@@ -10,5 +10,16 @@ background-size: cover;
 }
 
 .main {
+display: flex;
+flex-direction: row;
+width: 100%;
+justify-content: space-between;
+}
 
+.center {
+width: 45%;
+}
+
+.sidebar {
+ width: 25%
 }
