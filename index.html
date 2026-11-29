@@ -36,7 +36,31 @@
     </div>
   </div>
 </div>
-  
+  <script>
+ const button = document.getElementById('randombutton');
+ const output = document.getElementById('randomoutput');
+ 
+ button.addEventListener('click', randomFact);
+
+    function randomFact() {
+   let list = [
+    "I used to be obsessed with watching solar system timeline videos when I was 8.",
+     "I can't handle spice. At all.",
+     "I have a rare language disorder called Palilalia. I'm special, I know.",
+     "I'm left handed.",
+     "I have a very, very small appetite.",
+     "Geometry Dash completely ruined my music taste.",
+     "I like to pace around rooms to get my thoughts running.",
+     "I like having colors as bright as possible, as you can tell :)",
+     "Chicken wings are my favorite food!",
+     "I think flash animations are really cool.",
+     "I won 4th Grade Student of The Year for my county back when I was still living in Florida. I think I peaked in elementary school",
+     "I watch shows very inconsistently. I could watch like 6 episodes in one day and not touch it for the next 3 months. Same applies with books."
+     ]
+      let arrayN = Math.floor(Math.random() * list.length);
+      output.innerHTML = list[arrayN];
+    }
+  </script>
 </div>
   
 </body>
