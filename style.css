@@ -46,8 +46,20 @@ border-radius: 5px;
 background: rgba(255, 255, 255, 0.5);
 width: 95%;
   height: 95%;
+  margin: auto;
+  text-align: center;
 }
 
+p {
+font-size: 4vh;
+  font-family: arial;
+  color: #030;
+}
+
+.subhead {
+font-size: 4.45vh;
+color: #055;
+}
 button {
 
   ]
