@@ -68,7 +68,7 @@ text-align: center;
 --background-img: url('https://popcorncat2013.github.io/popcornpanther7/butterflies.svg');
 --div-color: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.3) 100%), repeating-linear-gradient(235deg, rgb(39, 206, 245) 0% 5%, rgb(2, 107, 247) 5% 10%);
 --div-border: 4px ridge #00a;
---box-shadow: 0 5px 20px #060;
+--box-shadow: 0 5px 20px #006;
 --p-color: #003;
 --subhead-color: #055;
 --button-color: linear-gradient(180deg, #0f0 0%, #0b0 100%);
