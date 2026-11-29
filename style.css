@@ -3,7 +3,11 @@ width: 80%;
   height: 60%;
 }
 
+body {
+background: url(https://popcorncat2013.github.io/popcornpanther7/background.svg);
+background-size: cover;
 
+}
 
 .main {
 
