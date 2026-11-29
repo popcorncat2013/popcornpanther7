@@ -111,6 +111,7 @@ width: 45%;
 .mainside {
 width: 70%;
 height: 100%;
+overflow: scroll;
 }
 
 .sidebar {
