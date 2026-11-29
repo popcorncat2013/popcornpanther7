@@ -75,6 +75,10 @@ text-align: center;
 --button-font-color: #080;
 }
 
+ul {
+color: var(--p-color);
+}
+
 * {
  box-sizing: border-box;
 }
