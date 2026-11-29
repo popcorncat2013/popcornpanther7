@@ -10,6 +10,28 @@ background-size: cover;
 
 }
 
+.title {
+width: 100%;
+height: 20vh;
+margin: 5px auto;
+background: rgba(255, 255, 255, 0.6);
+border-radius: 20px;
+}
+.title h1 {
+font-family: impact;
+color: transparent;
+  background: repeating-linear-gradient(235deg, red 0% 5%, #ff8000 5% 10%, #ff0 10% 15%, #0f0 15% 20%, #00f 20% 25%, #9000ff 25% 30%);
+  background-clip: text;
+  font-size: 15vh;
+  text-align: center;
+  animation: gradAnimation 5s linear infinite;
+}
+
+@keyframes gradAnimation {
+0% {background-position: 200% 50%;}
+100% {background-position: 0% 50%;}
+}
+
 .mainpage {
 --background-img: url('https://popcorncat2013.github.io/popcornpanther7/background.svg');
 }
