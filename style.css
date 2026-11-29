@@ -42,7 +42,7 @@ width: 45%;
 }
 
 .textholder {
-border-radius: 5px;
+border-radius: 10px;
 background: rgba(255, 255, 255, 0.5);
 width: 95%;
   height: 95%;
@@ -51,7 +51,7 @@ width: 95%;
 }
 
 p {
-font-size: 4vh;
+font-size: 2.5vh;
   font-family: arial;
   color: #030;
 }
@@ -59,9 +59,15 @@ font-size: 4vh;
 .subhead {
 font-size: 4.45vh;
 color: #055;
+-webkit-text-stroke: 0.2vh black;
 }
-button {
 
+button {
+ background-image: linear-gradient(180deg, rgb(39, 206, 245) 0%, rgb(2, 107, 247) 100%);
+ border: 4px groove #00f;
+ font-size: 5vh;
+ font-weight: 900;
+ color: #008;
   ]
 
 hr {
