@@ -34,7 +34,7 @@ font-size: 15vh;
 font-weight: bold;
 text-align: center;
   margin: 0;
-  font-size: impact;
+  font-family: impact;
   text-shadow: 0 5px white;
 }
 
@@ -43,7 +43,7 @@ color: var(--p-color);
 font-size: 10vh;
 text-align: center;
   margin: 0;
-  font-size: impact;
+  font-family: impact;
   text-shadow: 0 3px white;
 }
 
