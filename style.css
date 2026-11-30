@@ -185,13 +185,19 @@ border: var(--div-border);
 }
 
   #stamp {
-transition: 1s all;
+transition: 0.3s all;
     transition-timing-function: ease-in-out;
     position: fixed;
     left: 0;
+    animation: tilt 1s infinite linear;
     bottom: 0;
   }
-
+@keyframes tilt {
+0% {transform: rotate(-10deg)}
+49.999% {transform: rotate(-10deg)}
+50% {transform: rotate(10deg)}
+100% {transform: rotate(10deg)}
+}
   #stamp:hover {
  transform: scale(110%);
   }
