@@ -1,0 +1,127 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 361 266" width="361" height="266">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m0 0h361v266h-361z"/>
+		</clipPath>
+		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-316.405,159.896,-137.918,-272.914,368.037,-9.869)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset=".554" stop-color="#3a3a3a"/>
+			<stop offset="1" stop-color="#3a3a3a"/>
+		</linearGradient>
+		<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(84.555,90.459,-90.459,84.555,119.443,48.96)">
+			<stop offset="0" stop-color="#6a67ff"/>
+			<stop offset="1" stop-color="#2924ff"/>
+		</radialGradient>
+		<radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-64.932,41.538,-41.538,-64.932,294.86,30.541)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.38,13.73,-13.73,14.38,112.921,123.859)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.38,13.73,-13.73,14.38,244.921,123.859)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.38,13.73,-13.73,14.38,134.921,144.859)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g7" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.38,13.73,-13.73,14.38,156.921,144.859)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g8" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.38,13.73,-13.73,14.38,178.921,144.859)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g9" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.38,13.73,-13.73,14.38,200.921,144.859)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g10" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14.38,13.73,-13.73,14.38,222.921,144.859)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g11" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-15.164,20.884,-20.884,-15.164,157.589,43.737)">
+			<stop offset=".731" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<radialGradient id="g12" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.623,18.909,-18.909,2.623,237.556,59.324)">
+			<stop offset=".742" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#6a67ff"/>
+		</radialGradient>
+		<linearGradient id="g13" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-320.843,61.538,-23.982,-125.037,334.737,196.75)">
+			<stop offset="0" stop-color="#5f5f5f"/>
+			<stop offset="1" stop-color="#3a3a3a"/>
+		</linearGradient>
+		<linearGradient id="g14" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-221.724,57.342,-25.515,-98.659,271.04,195.341)">
+			<stop offset="0" stop-color="#e2e2e2"/>
+			<stop offset=".199" stop-color="#b3b3b3"/>
+			<stop offset="1" stop-color="#686868"/>
+		</linearGradient>
+		<radialGradient id="g15" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18.268,19.543,-19.543,18.268,269.306,232.417)">
+			<stop offset="0" stop-color="#6a67ff"/>
+			<stop offset="1" stop-color="#2924ff"/>
+		</radialGradient>
+		<radialGradient id="g16" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(10.937,11.701,-11.701,10.937,188.834,210.961)">
+			<stop offset="0" stop-color="#6a67ff"/>
+			<stop offset="1" stop-color="#2924ff"/>
+		</radialGradient>
+	</defs>
+	<style>
+		.s0 { fill: url(#g1);stroke: #000000;stroke-miterlimit:10 } 
+		.s1 { fill: url(#g2);stroke: #000000;stroke-miterlimit:10 } 
+		.s2 { fill: url(#g3) } 
+		.s3 { fill: url(#g4);stroke: #000000;stroke-miterlimit:10 } 
+		.s4 { fill: url(#g5);stroke: #000000;stroke-miterlimit:10 } 
+		.s5 { fill: url(#g6);stroke: #000000;stroke-miterlimit:10 } 
+		.s6 { fill: url(#g7);stroke: #000000;stroke-miterlimit:10 } 
+		.s7 { fill: url(#g8);stroke: #000000;stroke-miterlimit:10 } 
+		.s8 { fill: url(#g9);stroke: #000000;stroke-miterlimit:10 } 
+		.s9 { fill: url(#g10);stroke: #000000;stroke-miterlimit:10 } 
+		.s10 { fill: url(#g11);stroke: #000000;stroke-miterlimit:10 } 
+		.s11 { fill: url(#g12);stroke: #000000;stroke-miterlimit:10 } 
+		.s12 { fill: url(#g13);stroke: #000000;stroke-miterlimit:10 } 
+		.s13 { fill: url(#g14);stroke: #000000;stroke-miterlimit:10 } 
+		.s14 { fill: none;stroke: #000000;stroke-miterlimit:10 } 
+		.s15 { fill: none;stroke: #000000;stroke-miterlimit:10;stroke-width: 3 } 
+		.s16 { fill: url(#g15);stroke: #000000;stroke-miterlimit:10 } 
+		.s17 { fill: url(#g16);stroke: #000000;stroke-miterlimit:10 } 
+	</style>
+	<g id="Artboard 1" clip-path="url(#cp1)">
+		<g id="Layer 1">
+			<path id="Shape 1" class="s0" d="m354.03 4.91l-57.07 178.79h-229.44l-60-178.79z"/>
+			<g id="screen">
+				<path id="screen" class="s1" d="m323 20.92l-46.85 146.77h-188.35l-49.25-146.77z"/>
+				<path id="Shape 1 copy 3" class="s2" d="m322.03 21.7l-45.88 145.99 20.81-128.39-258.41-18.38z"/>
+				<g id="mouth">
+					<path id="Shape 3" class="s3" d="m126 114v21h-22v-21z"/>
+					<path id="Shape 3 copy 6" class="s4" d="m258 114v21h-22v-21z"/>
+					<path id="Shape 3 copy" class="s5" d="m148 135v21h-22v-21z"/>
+					<path id="Shape 3 copy 2" class="s6" d="m170 135v21h-22v-21z"/>
+					<path id="Shape 3 copy 3" class="s7" d="m192 135v21h-22v-21z"/>
+					<path id="Shape 3 copy 4" class="s8" d="m214 135v21h-22v-21z"/>
+					<path id="Shape 3 copy 5" class="s9" d="m236 135v21h-22v-21z"/>
+				</g>
+				<path id="Shape 2" class="s10" d="m163.91 38.38l-11.91 71.62h-35l-13.83-72.52z"/>
+				<path id="Shape 2 copy" class="s11" d="m244 38v72h-35v-72z"/>
+			</g>
+			<path id="Shape 1 copy" class="s12" d="m354.03 263l-57.07-80.09h-229.44l-60 80.09z"/>
+			<path id="Shape 1 copy 2" class="s13" d="m314.57 250.88l-44.07-61.85h-177.19l-46.33 61.85z"/>
+			<path id="Shape 4" class="s14" d="m181 188.95v62.41z"/>
+			<path id="Shape 5" class="s14" d="m80.92 206.3l200.49-2.3z"/>
+			<path id="Shape 6" class="s14" d="m69.74 221.39l224.11 1.19z"/>
+			<path id="Shape 7" class="s14" d="m57.18 238.11l202.83-0.6z"/>
+			<path id="Shape 8" class="s14" d="m90.23 193.61l183.27 0.75z"/>
+			<path id="Shape 4 copy 4" class="s15" d="m211 188.95l8.69 62.41z"/>
+			<path id="Shape 9" class="s16" d="m294.18 222.54l20.67 28.82h-49.01l-11.66-28.84z"/>
+			<path id="Shape 10" class="s17" d="m212.01 204.98l2.25 16.83-33.26-0.12v-16.93z"/>
+			<path id="Shape 4 copy" class="s14" d="m152 188.95l-11.22 62.41z"/>
+			<path id="Shape 4 copy 2" class="s14" d="m122 188.95l-25.97 62.41z"/>
+			<path id="Shape 4 copy 5" class="s14" d="m240.03 188.95l25.97 62.41z"/>
+			<path id="Shape 4 copy 3" class="s14" d="m102 188.95l-46.27 62.41z"/>
+		</g>
+	</g>
+</svg>

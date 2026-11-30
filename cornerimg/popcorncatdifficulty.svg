@@ -1,0 +1,97 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 534 633" width="534" height="633">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m0 0h534v633h-534z"/>
+		</clipPath>
+		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-300.092,191.367,0,126.917,308.092)">
+			<stop offset="0" stop-color="#ffb476"/>
+			<stop offset="1" stop-color="#ffd5b3"/>
+		</linearGradient>
+		<linearGradient id="g2" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-167.757,-279.195,215.028,-129.201,210.796,297.643)">
+			<stop offset="0" stop-color="#000000"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g3" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-270.514,231.643,0,412.195,328.085)">
+			<stop offset="0" stop-color="#ffb476"/>
+			<stop offset="1" stop-color="#ffd5b3"/>
+		</linearGradient>
+		<linearGradient id="g4" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(217.648,-158.131,119.366,164.293,303.371,271.893)">
+			<stop offset="0" stop-color="#000000"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g5" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-63.289,-63.289,49.677,-49.677,492.435,239.264)">
+			<stop offset="0" stop-color="#cecece"/>
+			<stop offset="1" stop-color="#f8f8f8"/>
+		</linearGradient>
+		<linearGradient id="g6" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-63.289,-63.289,80.634,-80.634,104.621,239.264)">
+			<stop offset="0" stop-color="#cecece"/>
+			<stop offset="1" stop-color="#f8f8f8"/>
+		</linearGradient>
+		<linearGradient id="g7" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-474.61,506,0,258.002,628.502)">
+			<stop offset="0" stop-color="#ffb476"/>
+			<stop offset="1" stop-color="#ffd5b3"/>
+		</linearGradient>
+		<linearGradient id="g8" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-474.61,506,0,258.002,628.502)">
+			<stop offset="0" stop-color="#000000"/>
+			<stop offset="1" stop-color="#f8f8f8"/>
+		</linearGradient>
+		<linearGradient id="g9" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-134.664,-134.664,133.349,-133.349,333.556,238.554)">
+			<stop offset="0" stop-color="#cecece"/>
+			<stop offset="1" stop-color="#f8f8f8"/>
+		</linearGradient>
+		<linearGradient id="g10" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-77.709,147.298,0,153.977,207.907)">
+			<stop offset="0" stop-color="#0066ff" stop-opacity=".8"/>
+			<stop offset="1" stop-color="#387eff" stop-opacity=".5"/>
+		</linearGradient>
+		<linearGradient id="g11" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-84.067,162.034,0,372.781,212.285)">
+			<stop offset="0" stop-color="#ff0000" stop-opacity=".8"/>
+			<stop offset="1" stop-color="#ff3848" stop-opacity=".5"/>
+		</linearGradient>
+	</defs>
+	<style>
+		.s0 { fill: url(#g1);stroke: #000000;stroke-miterlimit:100;stroke-width: 10 } 
+		.s1 { mix-blend-mode: overlay;fill: none;stroke: url(#g2);stroke-miterlimit:100;stroke-width: 10 } 
+		.s2 { fill: url(#g3);stroke: #000000;stroke-miterlimit:100;stroke-width: 10 } 
+		.s3 { mix-blend-mode: overlay;fill: none;stroke: url(#g4);stroke-miterlimit:100;stroke-width: 10 } 
+		.s4 { fill: url(#g5);stroke: #000000;stroke-miterlimit:100;stroke-width: 10 } 
+		.s5 { fill: url(#g6);stroke: #000000;stroke-miterlimit:100;stroke-width: 10 } 
+		.s6 { fill: url(#g7);stroke: #000000;stroke-miterlimit:100;stroke-width: 10 } 
+		.s7 { mix-blend-mode: overlay;fill: url(#g8) } 
+		.s8 { fill: none;stroke: #000000;stroke-linecap: round;stroke-miterlimit:100;stroke-width: 10 } 
+		.s9 { fill: #000000 } 
+		.s10 { fill: #ffffff } 
+		.s11 { fill: url(#g9);stroke: #000000;stroke-miterlimit:100;stroke-width: 10 } 
+		.s12 { fill: url(#g10);stroke: #000000;stroke-miterlimit:100;stroke-width: 10 } 
+		.s13 { fill: url(#g11);stroke: #000000;stroke-miterlimit:100;stroke-width: 10 } 
+	</style>
+	<g id="Clip-Path: Artboard 1" clip-path="url(#cp1)">
+		<g id="Artboard 1">
+			<g id="head">
+				<path id="ear" fill-rule="evenodd" class="s0" d="m59.49 308.09c0 0-25.07-69.45-27.96-139.73-3.29-79.67 21.03-160.36 21.03-160.36 0 0 60.16 33.98 104.31 83.85 39.44 44.56 65.73 102.19 65.73 102.19"/>
+				<path id="ear copy 2" fill-rule="evenodd" class="s1" d="m64.19 297.64c0 0-23.33-64.61-26.02-130-3.05-74.12 19.57-149.19 19.57-149.19 0 0 55.97 31.61 97.04 78.01 36.7 41.46 61.16 95.07 61.16 95.07"/>
+				<path id="ear" fill-rule="evenodd" class="s2" d="m397.92 328.08c0 0 51.49-52.92 83.11-115.75 35.85-71.22 46.98-154.76 46.98-154.76 0 0-68.81 6.14-129.6 33.36-54.32 24.32-102.04 65.97-102.04 65.97"/>
+				<path id="ear copy" fill-rule="evenodd" class="s3" d="m398.78 319.92c0 0 48.38-49.74 78.09-108.77 33.69-66.92 44.15-145.41 44.15-145.41 0 0-64.66 5.77-121.78 31.34-51.03 22.86-95.87 61.99-95.87 61.99"/>
+				<path id="handle" fill-rule="evenodd" class="s4" d="m467.97 126.92l24.46 157.86-36.31 5.07-26.97-164.46z"/>
+				<path id="handle" fill-rule="evenodd" class="s5" d="m65.8 126.92l-24.47 157.86 36.32 5.07 26.97-164.46z"/>
+				<path id="head" fill-rule="evenodd" class="s6" d="m258 628.5c-139.91 0-253-106.07-253-237.3 0-131.23 113.09-237.31 253-237.31 139.91 0 253 106.08 253 237.31 0 131.23-113.09 237.3-253 237.3z"/>
+				<path id="head copy" fill-rule="evenodd" class="s7" d="m258 628.5c-139.91 0-253-106.07-253-237.3 0-131.23 113.09-237.31 253-237.31 139.91 0 253 106.08 253 237.31 0 131.23-113.09 237.3-253 237.3zm-236.55-237.3c0 122.69 105.74 221.87 236.55 221.87 130.81 0 236.55-99.18 236.55-221.87 0-122.7-105.74-221.88-236.55-221.88-130.81 0-236.55 99.18-236.55 221.88z"/>
+				<path id="Shape 1" fill-rule="evenodd" class="s8" d="m115.75 459.79c0 0 25.44 34.77 71.46 33.96 37.87-0.67 59.31-28.72 79.79-28.44 20.41 0.27 42.46 29.36 79.99 28.44 46.42-1.15 66.84-39.25 66.84-39.25"/>
+				<g id="eye">
+					<path id="eye" fill-rule="evenodd" class="s9" d="m104.84 364.27c-10.3-11.76-16.54-27.18-16.54-44.07 0-36.97 29.87-66.86 66.82-66.86 36.96 0 66.83 29.89 66.83 66.86 0 16.15-5.71 30.95-15.21 42.5-13.38-2.96-29.88-4.7-47.74-4.7-20.84 0-39.82 2.37-54.16 6.27z"/>
+					<path id="eye copy" fill-rule="evenodd" class="s10" d="m129.99 318c-12.16 0-21.99-9.83-21.99-22 0-12.17 9.83-22 21.99-22 12.16 0 21.99 9.83 21.99 22 0 12.17-9.83 22-21.99 22z"/>
+				</g>
+				<path id="eyebrow" fill-rule="evenodd" class="s9" d="m246.05 211.81c0 0-80.14-8.49-118.66 7.42-38.53 15.91-31.43 54.98-66.67 46.48-13.45-3.24-28.34-38.19 25.81-74.72 54.65-36.86 159.52 20.82 159.52 20.82z"/>
+				<path id="eyebrow" fill-rule="evenodd" class="s9" d="m288.1 211.81c0 0 80.14-8.49 118.66 7.42 38.53 15.91 31.43 54.98 66.67 46.48 13.46-3.24 28.34-38.19-25.81-74.72-54.65-36.86-159.52 20.82-159.52 20.82z"/>
+				<g id="eye">
+					<path id="eye" fill-rule="evenodd" class="s9" d="m365.12 253.34c36.96 0 66.83 29.89 66.83 66.86 0 16.89-6.24 32.31-16.54 44.07-14.34-3.9-33.32-6.27-54.16-6.27-17.86 0-34.36 1.74-47.74 4.7-9.5-11.55-15.21-26.35-15.21-42.5 0-36.97 29.87-66.86 66.82-66.86z"/>
+					<path id="eye copy" fill-rule="evenodd" class="s10" d="m339.99 318c-12.16 0-21.99-9.83-21.99-22 0-12.17 9.83-22 21.99-22 12.16 0 21.99 9.83 21.99 22 0 12.17-9.83 22-21.99 22z"/>
+				</g>
+				<g id="3d glasses">
+					<path id="glasses" fill-rule="evenodd" class="s11" d="m464.45 115.57c0 0 9.21 24.97 10.19 50.11 1.29 32.98-10.52 66.23-10.52 66.23 0 0-27.79 6.95-55.34 6.63-41.34-0.47-82.22-15.27-82.22-15.27l-55.09-81.81c0 0-6.35-2.83-12.74-2.87-5.92-0.04-11.86 2.35-11.86 2.35l-42.8 82.85c0 0-29.82 8.49-59.94 10.09-37.53 2-75.5-6.08-75.5-6.08 0 0-12.05-32.55-10.84-64.87 0.89-23.75 9.61-47.36 9.61-47.36 0 0 100.45-11.8 200.89-11.68 98.08 0.12 196.16 11.68 196.16 11.68zm-275.16 92.34l39.16-77.83-145.24 3.09-2.88 74.74zm261.85 3.23l1.91-76.45-162.05-6.09 51.73 81.02z"/>
+					<path id="blue glass" fill-rule="evenodd" class="s12" d="m227.63 130.2l-38.34 77.71h-108.96l2.76-74.96z"/>
+					<path id="red glass" fill-rule="evenodd" class="s13" d="m453.8 134.69l-1.52 77.6-109.55-1.91-50.97-82.16z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>
