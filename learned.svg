@@ -1,0 +1,76 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+	<defs>
+		<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(640,720,-720,640,640,0)">
+			<stop offset="0" stop-color="#fbd0ff"/>
+			<stop offset=".35" stop-color="#ff00f9"/>
+			<stop offset="1" stop-color="#64006c"/>
+		</radialGradient>
+		<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(51.075,122.579,-122.579,51.075,290.362,273.753)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+		<radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(46.811,112.347,-112.347,46.811,473.792,518.65)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+		<radialGradient id="g4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(98.419,109.797,-109.797,98.419,471.08,42.758)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+		<radialGradient id="g5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(153.321,77.351,-77.351,153.321,695.196,598.969)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+		<radialGradient id="g6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(116.684,91.975,-91.975,116.684,159.605,666.855)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+		<radialGradient id="g7" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(144.573,112.136,-112.136,144.573,964.443,41.161)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+		<radialGradient id="g8" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(116.001,10.272,-10.272,116.001,640.428,396.118)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+		<radialGradient id="g9" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(134.374,40.622,-40.622,134.374,1145.404,307.542)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+		<radialGradient id="g10" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(124.184,68.579,-68.579,124.184,996.033,533.405)">
+			<stop offset="0" stop-color="#ffd0d6"/>
+			<stop offset=".35" stop-color="#ff0000"/>
+			<stop offset="1" stop-color="#9a0000"/>
+		</radialGradient>
+	</defs>
+	<style>
+		.s0 { fill: url(#g1) } 
+		.s1 { fill: url(#g2) } 
+		.s2 { fill: url(#g3) } 
+		.s3 { fill: url(#g4) } 
+		.s4 { fill: url(#g5) } 
+		.s5 { fill: url(#g6) } 
+		.s6 { fill: url(#g7) } 
+		.s7 { fill: url(#g8) } 
+		.s8 { fill: url(#g9) } 
+		.s9 { fill: url(#g10) } 
+	</style>
+	<path id="sky" fill-rule="evenodd" class="s0" d="m1280 0v720h-1280v-720z"/>
+	<path id="Layer 2" class="s1" d="m268 458c0 0-172.64-87.04-92-182 37.21-43.82 96 10 96 10 0 0 57.05-67.1 97.46-17.07 40.41 50.02-101.46 189.07-101.46 189.07z"/>
+	<path id="Layer 2 copy 3" class="s2" d="m347.72 684.8c0 0-44.48-188.15 80.1-187.54 57.49 0.29 54.12 79.92 54.12 79.92 0 0 88.07 0.49 75.79 63.61-12.29 63.12-210.01 44.01-210.01 44.01z"/>
+	<path id="Layer 2 copy 4" class="s3" d="m465.1 242.37c0 0-193.14 8.67-169.35-113.62 10.98-56.43 88.59-38.3 88.59-38.3 0 0 16.88-86.43 76.61-62.61 59.73 23.82 4.15 214.53 4.15 214.53z"/>
+	<path id="Layer 2 copy 6" class="s4" d="m675.96 799.27c0 0-97.24-167.11 22.14-202.73 55.09-16.44 75.01 60.74 75.01 60.74 0 0 84.41-25.13 91 38.83 6.6 63.97-188.15 103.16-188.15 103.16z"/>
+	<path id="Layer 2 copy 7" class="s5" d="m58.96 822.27c0 0-97.24-167.11 22.14-202.73 55.09-16.44 75.01 60.74 75.01 60.74 0 0 84.41-25.13 91 38.83 6.6 63.97-188.15 103.16-188.15 103.16z"/>
+	<path id="Layer 2 copy" class="s6" d="m1035.29 242c0 0 172.64-87.04 92-182-37.21-43.82-96 10-96 10 0 0-57.05-67.1-97.46-17.07-40.41 50.02 101.46 189.07 101.46 189.07z"/>
+	<path id="Layer 2 copy 8" class="s7" d="m637.29 568c0 0 172.64-87.04 92-182-37.21-43.82-96 10-96 10 0 0-57.05-67.1-97.46-17.07-40.41 50.02 101.46 189.07 101.46 189.07z"/>
+	<path id="Layer 2 copy 5" class="s8" d="m1294.48 450.86c0 0 111.25-158.11-4.62-203.88-53.47-21.11-79.96 54.06-79.96 54.06 0 0-81.93-32.29-94.01 30.87-12.07 63.16 178.59 118.95 178.59 118.95z"/>
+	<path id="Layer 2 copy 2" class="s9" d="m1055.29 738c0 0 172.64-87.04 92-182-37.21-43.82-96 10-96 10 0 0-57.05-67.1-97.46-17.07-40.41 50.02 101.46 189.07 101.46 189.07z"/>
+</svg>
