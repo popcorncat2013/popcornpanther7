@@ -13,7 +13,7 @@ stamp.src = src;
 
 stamp.addEventListener("click", newImage);
 
-function newImage {
+function newImage() {
 arrayN = Math.floor(Math.random() * list.length);
 src = "https://popcorncat2013.github.io/popcornpanther7/cornerimg/" + list[arrayN];
 stamp.src = src;
