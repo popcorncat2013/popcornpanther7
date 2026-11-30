@@ -178,7 +178,7 @@ button {
  color: var(--button-font-color);
  padding: 5px;
  margin: 1vh 0;
-  ]
+}
 
 hr {
 border: var(--div-border);
