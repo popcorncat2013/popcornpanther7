@@ -191,6 +191,7 @@ transition: 0.3s all;
     left: 0;
     animation: tilt 1s infinite linear;
     bottom: 0;
+    height: 30%;
   }
 @keyframes tilt {
 0% {transform: rotate(-10deg)}
@@ -199,5 +200,5 @@ transition: 0.3s all;
 100% {transform: rotate(10deg)}
 }
   #stamp:hover {
- transform: scale(110%);
+    height: 35%;
   }
