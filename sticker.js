@@ -7,14 +7,14 @@ const list = [
 "rainbowsmiley.svg"
   ]
 const stamp = document.getElementById("stamp");
-let arrayN = Math.floor(Math.random * 6);
+let arrayN = Math.floor(Math.random() * list.length);
 let src = "https://popcorncat2013.github.io/popcornpanther7/cornerimg/" + list[arrayN];
 stamp.src = src;
 
 stamp.addEventListener("click", newImage);
 
 function newImage {
-arrayN = Math.floor(Math.random * 6);
+arrayN = Math.floor(Math.random() * list.length);
 src = "https://popcorncat2013.github.io/popcornpanther7/cornerimg/" + list[arrayN];
 stamp.src = src;
 }
