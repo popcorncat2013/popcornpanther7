@@ -89,7 +89,7 @@ text-align: center;
 }
 
 .learned {
---background-img: url('https://popcorncat2013.github.io/popcornpanther7/city.svg');
+--background-img: url('https://popcorncat2013.github.io/popcornpanther7/learned.svg');
 --div-color: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.3) 100%), repeating-linear-gradient(235deg, #f00 0% 5%, #c00 5% 10%);
 --box-shadow: 0 5px 20px #600;
 --div-border: 4px ridge #a00;
