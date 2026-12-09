@@ -25,7 +25,7 @@ background-clip: text;
 font-size: 15vh;
 text-align: center;
 animation: gradAnimation 5s linear infinite;
--webkit-text-stroke: 2vh blue;
+-webkit-text-stroke: 0.5vh blue;
 }
 
 h2 {
