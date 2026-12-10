@@ -39,7 +39,20 @@ width: 60vh;
   <button class="option">Yes</button>
 </div>
   </div>
-  <script src="desat.js"></script> 
+  <script>
+const option = document.querySelectorAll(".option");
+for (i = 0;i < option.length;i++) {
+option[i].addEventListener("click", function() {
+let number = this.name;
+ localStorage.setItem("grayscale", number);
+ document.documentElement.className = localStorage.getItem("grayscale");
+ setTimeOut(gotoMain, 500);
+})
+}
+gotoMain() {
+window.location.href = "https://popcorncat2013.github.io/popcornpanther7";
+}   
+  </script> 
 </body>
   
 </html>
