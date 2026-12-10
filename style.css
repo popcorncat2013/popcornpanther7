@@ -150,7 +150,7 @@ overflow: scroll;
 }
 
 .textholder {
-border-radius: 10px;
+border-radius: 2vh;
 background: rgba(255, 255, 255, 0.5);
 width: 95%;
   height: auto;
@@ -176,7 +176,7 @@ button {
  font-size: 4vh;
  font-weight: 900;
  color: var(--button-font-color);
- padding: 5px;
+ padding: 1vh;
  margin: 1vh 0;
 }
 
