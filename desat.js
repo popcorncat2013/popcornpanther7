@@ -15,6 +15,6 @@ let number = this.name;
  setTimeOut(gotoMain, 500);
 })
 }
-gotoMain {
+gotoMain() {
 window.location.href = "https://popcorncat2013.github.io/popcornpanther7";
 }
