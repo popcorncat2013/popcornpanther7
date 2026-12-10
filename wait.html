@@ -35,8 +35,10 @@ width: 60vh;
 <div class="middle">
 <h1>Wait a second!</h1>
   <p>Do you want to proceed with the screen desaturated? The website is pretty bright.</p>
+  <a href="https://popcorncat2013.github.io/popcornpanther7">
   <button class="option">No</button>
   <button class="option">Yes</button>
+  </a>
 </div>
   </div>
   <script>
@@ -46,12 +48,8 @@ option[i].addEventListener("click", function() {
 let number = this.name;
  localStorage.setItem("grayscale", number);
  document.documentElement.className = localStorage.getItem("grayscale");
- setTimeOut(gotoMain, 500);
-})
+});
 }
-gotoMain() {
-window.location.href = "https://popcorncat2013.github.io/popcornpanther7";
-}   
   </script> 
 </body>
   
