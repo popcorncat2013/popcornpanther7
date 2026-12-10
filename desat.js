@@ -12,6 +12,9 @@ option[i].addEventListener("click", function() {
 let number = this.name;
  localStorage.setItem("grayscale", number);
  document.documentElement.className = localStorage.getItem("grayscale");
- setTimeOut(window.location.href = "popcorncat2013.github.io/popcornpanther7", 500);
+ setTimeOut(gotoMain, 500);
+})
 }
+gotoMain {
+window.location.href = "https://popcorncat2013.github.io/popcornpanther7";
 }
