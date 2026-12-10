@@ -9,7 +9,7 @@ function setGrayscale() {
 const option = document.querySelectorAll(".option");
 for (i = 0;i < option.length;i++) {
 option[i].addEventListener("click", function() {
-let number = this.innerHTML;
+let number = this.name;
  localStorage.setItem("grayscale", number);
  document.documentElement.className = localStorage.getItem("grayscale");
  setTimeOut(window.location.href = "popcorncat2013.github.io/popcornpanther7", 500);
