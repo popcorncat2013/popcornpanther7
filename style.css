@@ -208,6 +208,9 @@ position: fixed;
  right: 10px;
   transition: all 0.5s;
 }
+.grayscale {
+filter: grayscale(60%);
+}
 #desaturate:hover {
 transform: scale(105%);
 }
