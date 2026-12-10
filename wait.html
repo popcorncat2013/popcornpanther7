@@ -45,7 +45,7 @@ width: 60vh;
 const option = document.querySelectorAll(".option");
 for (i = 0;i < option.length;i++) {
 option[i].addEventListener("click", function() {
-let number = this.name;
+let number = option[i].name;
  localStorage.setItem("grayscale", number);
  document.documentElement.className = localStorage.getItem("grayscale");
 });
