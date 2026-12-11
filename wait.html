@@ -27,7 +27,16 @@ width: 60vh;
         font-weight: bold;
         margin: 0.5vh 0;
       }
-      
+
+      .buttons {
+ display: flex;
+width: 100%;
+justify-content: space-between;
+      }
+      .buttons button {
+padding: 0.5vh;
+        font-size: 3vh;
+      }
     </style>
   </head>
 <body>
@@ -35,10 +44,12 @@ width: 60vh;
 <div class="middle">
 <h1>Wait a second!</h1>
   <p>Do you want to proceed with the screen desaturated? The website is pretty bright.</p>
+  <div class="buttons">
   <a href="https://popcorncat2013.github.io/popcornpanther7">
   <button class="option" name="0">No</button>
   <button class="option" name="1">Yes</button>
   </a>
+  </div>
 </div>
   </div>
   <script>
