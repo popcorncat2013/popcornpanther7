@@ -35,8 +35,10 @@ width: 60vh;
 <div class="middle">
 <h1>Wait a second!</h1>
   <p>Do you want to proceed with the screen desaturated? The website is pretty bright.</p>
+  <a href="https://popcorncat2013.github.io/popcornpanther7">
   <button class="option" name="0">No</button>
   <button class="option" name="1">Yes</button>
+  </a>
 </div>
   </div>
   <script>
@@ -44,7 +46,7 @@ const option = document.querySelectorAll(".option");
 for (i = 0;i < option.length;i++) {
 option[i].addEventListener("click", function() {
 let number = this.name;
- localStorage.setItem("grayscale", number);
+ localStorage.setItem("grayscale", grayscale[number]);
  document.documentElement.className = localStorage.getItem("grayscale");
 });
 }
